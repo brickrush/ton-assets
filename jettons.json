@@ -194,6 +194,17 @@
   ]
  },
  {
+  "address": "0:262a29e0167984257761c341ef47e96784fe04bb8fc124ef986e434c9b12d3c2",
+  "description": "got too deep into FISH, now I'm becoming a GHOST",
+  "image": "https://coin-media.tonfeed.fun/launchpad/images/b510e00b8e9ce25c393c8c39a6ccd9d3d487ba2f64affdc4233847d8502e2e7d.jpg",
+  "name": "Ghost",
+  "social": [
+   "https://t.me/ghost_on_ton",
+   "https://x.com/ghostonton"
+  ],
+  "symbol": "GHOST"
+ },
+ {
   "address": "0:5e9f1b4d4a61856d5f22707c57a525e4d8db6956cc9bf89134099b41bc803a1f",
   "description": "Telegram Gifts lotteries meet reward mechanics in a single token",
   "image": "https://i.ibb.co/7xNd4tt8/IMG-4487.png",
@@ -273,6 +284,17 @@
    "https://t.me/grok_with_ton"
   ],
   "symbol": "GWT"
+ },
+ {
+  "address": "0:268ffad000312ca840c4beb1a3fd9606383ba535de6e62a58f273bd5e7ee44ca",
+  "description": "Hana's DogFish (HDF)",
+  "image": "https://i.ibb.co/CKnfRGmn/Golden-HDF-Puppy-Coin.png",
+  "name": "Hana's DogFish",
+  "social": [
+   "https://t.me/Spider_Wealth",
+   "https://x.com/hdfonton"
+  ],
+  "symbol": "HDF"
  },
  {
   "address": "0:0fd2f0a8b86f4d387f57ed8f1dc6175fe9ef21734557508e73f302fe0bf8180b",
@@ -552,7 +574,7 @@
   ]
  },
  {
-  "address": "0:cd4aab1f3520d77421215350d92207d9524b5bc7721f329c56dc6adef5540f0b",
+  "address": "0:f57ea127315fa85fd9da54c353fd6e6f5c94a0cdd7c9415496dc13bef96a4b2b",
   "description": "Crazy narrative that have never been deployed before, it's literally Durov's BIO on VKontakte he put after VK was seized from him.  \u9053\u5fb7\u7d93",
   "image": "https://i.ibb.co/9mfGwJRJ/photo-2026-05-08-00-00-03.jpg",
   "name": "\u9053\u5fb7\u7d93",
@@ -2403,6 +2425,21 @@
   ]
  },
  {
+  "address": "0:ddb4577b4cf58400a1e9e50b4a61c31c579ef792a4d87ce8e8db7d4aa757988e",
+  "decimals": 9,
+  "description": "\u0422\u043e\u043a\u0435\u043d \u044d\u043a\u043e\u0441\u0438\u0441\u0442\u0435\u043c\u044b Method Incredible. \u041f\u0430\u0441\u0441\u0438\u0432\u043d\u044b\u0439 \u0434\u043e\u0445\u043e\u0434, \u0438\u0433\u0440\u044b, NFT, \u0438 \u043a\u043e\u043d\u0442\u0435\u043d\u0442.",
+  "image": "https://methodincredible.ru/logoCLD.jpg",
+  "name": "Cloudy Crystal",
+  "social": [
+   "https://t.me/BrilliantToken",
+   "https://x.com/BrilliantToken"
+  ],
+  "symbol": "CLD",
+  "websites": [
+   "https://methodincredible.ru"
+  ]
+ },
+ {
   "address": "0:10c15f6dd42b98540604a9ea7706107bc4716fadacbca2dd4a50cfa3b97241d8",
   "description": "CLAN REVARD (CLNR) - \u043f\u0440\u043e\u0437\u0440\u0430\u0447\u043d\u043e\u0441\u0442\u044c, \u0447\u0435\u0441\u0442\u043d\u044b\u0435 \u043a\u043e\u043d\u043a\u0443\u0440\u0441\u044b, \u0445\u043e\u0440\u043e\u0448\u0438\u0435 \u0434\u0438\u0432\u0438\u0434\u0435\u043d\u0434\u044b \u0441 \u0440\u0435\u0432\u0430\u0440\u0434\u043e\u0432, \u0441\u0438\u043b\u044c\u043d\u0430\u044f \u043a\u043e\u043c\u0430\u043d\u0434\u0430, \u043d\u0435\u043e\u0441\u043f\u043e\u0440\u0438\u043c\u0430\u044f \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0430 \u0438 \u0432\u043d\u0438\u043c\u0430\u043d\u0438\u0435 \u043a \u0447\u043b\u0435\u043d\u0430\u043c \u0442\u043e\u043a\u0435\u043d-\u0441\u043e\u043e\u0431\u0449\u0435\u0441\u0442\u0432\u0430 CLAN",
   "image": "https://i.ibb.co/4R6zsmY0/obraz-2025-08-11-124543967.png",
@@ -2528,6 +2565,19 @@
   "symbol": "COSA",
   "websites": [
    "https://crypto-cosanostra.io/"
+  ]
+ },
+ {
+  "address": "0:26d6da1a434d87d6b3a9905849161eedb18ba7a774b788f4ebf2c0f37a935399",
+  "description": "CoinPress is a community game token on TON. Press your prediction, place multi-bets with friends, and let automations settle the fun on-chain. CPRESS is not a wagering balance, deposit, share, or promise of winnings. No asset backing, fixed value, or redemption right is represented.",
+  "name": "CoinPress",
+  "social": [
+   "https://t.me/cpress_fun",
+   "https://x.com/cpress_fun"
+  ],
+  "symbol": "CPRESS",
+  "websites": [
+   "https://cpress.fun"
   ]
  },
  {
@@ -3012,6 +3062,21 @@
   ]
  },
  {
+  "address": "0:2683fbe1f3741956f1fb8e65783aa14b4e075843078794c604331bec6f147883",
+  "description": "Account deleted. Cat stayed. The ghost kitten of TON.",
+  "image": "https://deletedcat.com/assets/icon-256.png",
+  "name": "Deleted Ghost Cat",
+  "social": [
+   "https://t.me/deletedghostcat",
+   "https://t.me/deletedghostcatchat",
+   "https://x.com/deletedghostcat"
+  ],
+  "symbol": "DGC",
+  "websites": [
+   "https://deletedcat.com"
+  ]
+ },
+ {
   "address": "0:0f26961d1d2fa83b48cb1e0931588625a3e2d1740ddd2de6a8835585b1576f66",
   "decimals": 9,
   "description": "Official coin of Dragon Gold Miner, a mining game on Telegram.",
@@ -3091,6 +3156,21 @@
    "https://x.com/DictatorssAI"
   ],
   "symbol": "DAI",
+  "websites": [
+   "https://dictatorai.online"
+  ]
+ },
+ {
+  "address": "0:44cadbaad8d2871213f3f0d950a2fb8b6f5e34743a2a119329cf96ac9176f1df",
+  "description": "Dictator Reward ($DTR) - reward token of the Dictator AI ecosystem on TON. Every buy and sell on the official DeDust pool pays a tax (12% buy, 18% sell): 90% of it is paid to holders in GRAM, 10% is burned. No admin, not mintable, liquidity locked forever.",
+  "image": "https://dictatorai.online/dtr/dtr-logo-512.png",
+  "name": "Dictator Reward",
+  "social": [
+   "https://t.me/dictatoraitrading",
+   "https://t.me/dictatorchats",
+   "https://x.com/DictatorssAI"
+  ],
+  "symbol": "DTR",
   "websites": [
    "https://dictatorai.online"
   ]
@@ -3446,7 +3526,7 @@
   "symbol": "DUCK"
  },
  {
-  "address": "0:524b69d2b8efaf632f20d6480261503b322e21a5865a51bc06d592117ff28147",
+  "address": "0:1a1107e4a02f57bcbf519254ca2cc300f86cfd7d362e3d3ffb64844f3c73cd7f",
   "description": "DURIKOVICH is a meme coin inspired by Pavel Durov musical alter ego. Under this persona, he shares his original music compositions through his personal Telegram channel",
   "image": "https://i.ibb.co/NdgnGMpr/Durik.png",
   "name": "DURIKOVICH",
@@ -5926,6 +6006,30 @@
   ]
  },
  {
+  "address": "0:7d2868677743c0d349a5fde5d9a15ad0296adcc51bf734ddcb356a10a7f46a0d",
+  "decimals": 9,
+  "image": "https://fahwaofficial.github.io/images/logo-ifc.jpg?v=20261227",
+  "name": "IFZI",
+  "social": [
+   "https://t.me/fahwaofficial",
+   "https://x.com/fahwaofficial",
+   "https://www.instagram.com/fahwaofficial/",
+   "https://www.tiktok.com/@fahwaofficial",
+   "https://www.youtube.com/@fahwaofficial",
+   "https://soundcloud.com/fahwaofficial"
+  ],
+  "symbol": "IFZI",
+  "websites": [
+   "https://fahwaofficial.github.io/IFZI.html",
+   "https://open.spotify.com/artist/6qOw3MNO2ngGLW17HquCQK",
+   "https://music.apple.com/mx/artist/fahwa/1813073821",
+   "https://music.amazon.it/artists/B0F7RW3YL2/fahwa",
+   "https://fahwa.bandcamp.com/",
+   "https://genius.com/artists/Fahwa",
+   "https://musicbrainz.org/artist/85623249-de16-4582-ab32-a73b7aff093a"
+  ]
+ },
+ {
   "address": "0:164a5ad4f8e26525e31aed6243e467e83a0b808274dc06ae0aa395c21ce48ae9",
   "description": "Deployed from sTONks.",
   "image": "https://trueimages.ru/img/77/f1/2858c286.png",
@@ -6549,6 +6653,20 @@
    "https://lavetoken.com"
   ],
   "symbol": "LAVE"
+ },
+ {
+  "address": "0:6fc5532627ac548372c24e06344af919bece8e0c988e8b8062369140ee63aa52",
+  "description": "LAZY ROCK is a community meme token on TON with a Telegram Miner game. Launched on sTONks, traded on DeDust. Admin rights renounced (zero address), DeDust LP burned, team tokens locked with Raff Lock until 18 January 2027.",
+  "image": "https://img.stonks.cash/c6b8bdbd-0421-4196-9f03-b6a76750b874.png",
+  "name": "LAZY ROCK",
+  "social": [
+   "https://t.me/lazy_rock_token",
+   "https://t.me/LazyRockBuyBot"
+  ],
+  "symbol": "LAZYROCK",
+  "websites": [
+   "https://lazyrock.fun"
+  ]
  },
  {
   "address": "0:26a10a83cfac28049d5dbf0165d783c7743e8213779531de7c20d1512a9de7f5",
@@ -7715,7 +7833,7 @@
   "symbol": "MRSL"
  },
  {
-  "address": "0:ee1a0a9953bfc012088ec047be69ba3321e7eea1a8ab4d62cec9dedcfdff0687",
+  "address": "0:3fb914f75f4559987c8af65dd6cc097d877dce2e5b5d86cddec60c4dc68ae64e",
   "description": "based on the post by Durov \"https://t.me/durov/482\"",
   "image": "https://cdn.dexscreener.com/cms/images/1WQ1hE3OJZ-Yc9sC?width=800&height=800&fit=crop&quality=100&format=png",
   "name": "Make TON Great Again",
@@ -8574,6 +8692,20 @@
   "symbol": "PEW",
   "websites": [
    "https://pew.tg"
+  ]
+ },
+ {
+  "address": "0:26033b0cc9efe6a4fdf1fffc3708ca9c98c1edaf83d502c30e323fcda694e67b",
+  "description": "Plush Fish ($PFISH), a token with no grand mission other than looking cute. A soft blue fish on TON made for memes, good moods and a cozy community.",
+  "image": "https://coin-media.tonfeed.fun/launchpad/images/25413d890adca268dc029d34813622cef2dcb658690f770ba93f2205c42b6759.jpg",
+  "name": "Plush Fish",
+  "social": [
+   "https://t.me/plushfishton",
+   "https://x.com/plushfishton"
+  ],
+  "symbol": "PFISH",
+  "websites": [
+   "https://plushfish.skin/"
   ]
  },
  {
@@ -9639,7 +9771,7 @@
   ]
  },
  {
-  "address": "0:290b0668bde7ba746f0e1205e7a9eb66c0b26e39ac56385b7729c7c042e08e6452cd",
+  "address": "0:290b0668bde7ba746f0e1205e7a9eb66c0b26e39ac56385b7729c7c042e08e64",
   "description": "RewZo is a TON-based ecosystem with approximately 75000 users.",
   "name": "RewZo",
   "social": [
@@ -10876,19 +11008,19 @@
   ]
  },
  {
-  "address": "0:289f694243d4efd349caf285f7492e4a089ff81d43b934d26005b03483caba60",
-  "description": "The TONBINGO ecosystem's utility token on the TON blockchain",
-  "image": "https://raw.githubusercontent.com/locazia/assets/refs/heads/main/talon-logo.png",
+  "address": "0:35c72109a0c4168b100c40925f45cb589d43129ab80c1f103fe12c2bb9edc14f",
+  "description": "The DIGITAL LAW ecosystem's utility token on the TON blockchain",
+  "image": "https://raw.githubusercontent.com/delpydoc/images/a33f0d8f3e8bc9910ebbd502a7890ff5f2cff542/talon-logo-transparent.png",
   "name": "TALON",
   "social": [
-   "https://t.me/tonbingonews",
-   "https://t.me/tonbingoworld",
-   "https://youtube.com/@tonbingo"
+   "https://x.com/digitallawclub",
+   "https://www.youtube.com/@digitallawclub",
+   "https://t.me/digitallawnews",
+   "https://t.me/digitallawworld"
   ],
   "symbol": "TALON",
   "websites": [
-   "https://taloncoin.io/",
-   "https://tonbingo.com/"
+   "https://talon.club/"
   ]
  },
  {
@@ -11335,7 +11467,7 @@
   "address": "0:11b84c232ea6bf8ecc678d5ddc0faddedd291b29b4f9789ed2788e2660a79e0c",
   "decimals": 9,
   "description": "TIME is the utility token of Stellarium, a live Telegram Mini App with collectible on-chain planets, protocol-level demurrage, and a transparent three-level referral system.",
-  "image": "https://memetimeton.fun/logo.png",
+  "image": "https://stellarium.fun/logo.png",
   "name": "TIME",
   "social": [
    "https://t.me/Timegalaxy_bot",
@@ -11343,7 +11475,7 @@
   ],
   "symbol": "TIME",
   "websites": [
-   "https://memetimeton.fun/"
+   "https://stellarium.fun/"
   ]
  },
  {
@@ -12361,6 +12493,21 @@
    "https://x.com/the_vertus"
   ],
   "symbol": "VERT"
+ },
+ {
+  "address": "0:ae82907ea35ff7d938e65fd81a1fccd2df2107404b193e2f323a016dab173703",
+  "description": "VEXA is the reward token of the VEXA ecosystem on TON. Complete tasks, participate in challenges and competitions, and earn VEXA rewards.",
+  "image": "https://i.postimg.cc/prVhmJsd/file-00000000e06c82089168bfd648cc0f67.png",
+  "name": "VEXA",
+  "social": [
+   "https://t.me/VEXA1coin",
+   "https://t.me/VEXA1coinBOT",
+   "https://x.com/VEXA1coin"
+  ],
+  "symbol": "VEXA",
+  "websites": [
+   "https://vexacoin.replit.app/"
+  ]
  },
  {
   "address": "0:3eef98fda0a790a6c88fc65d8e540358b01d029c6872fbfbbd6a04f0c32a3e1b",
@@ -22817,6 +22964,11 @@
   "symbol": "MANDER"
  },
  {
+  "address": "0:26a527b6714e098623dd2fe44af1a8e620568ea4808e170257ce1848652062ba",
+  "name": "Steve Yun's Dog",
+  "symbol": "MANGO"
+ },
+ {
   "address": "0:63130f9239ef325769086c65591abb0fa4b4da6a800e13cec219723671ae1777",
   "name": "Margaritis",
   "symbol": "MARGA"
@@ -24015,6 +24167,11 @@
   "address": "0:8719fb83fa3e34cba2b14e6c820b8ba5b6ecf42b73c4be0467afc532746b60fc",
   "name": "Tonio",
   "symbol": "Tonio"
+ },
+ {
+  "address": "0:26210bbf39fcef2190aab62ef3a9ae21f62c845f910cef2bca9e0275bd4e897b",
+  "name": "Ubaidullah",
+  "symbol": "UBD"
  },
  {
   "address": "0:7695bb76b3f8dd516dcea1421befef51a0ad947865e6802ec19cec202ba3ff25",
